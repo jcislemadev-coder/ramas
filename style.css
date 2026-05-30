@@ -1,3 +1,63 @@
-body { font-family: sans-serif; background-color: #f4f4f4; color: #333; padding: 20px; }
-.comando { background: white; padding: 15px; margin-bottom: 10px; border-left: 5px solid #2ecc71; border-radius: 4px; }
-h1 { color: #2c3e50; }
+/* ===== ESTILO GENERAL ===== */
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== TITULO ===== */
+h1 {
+    font-size: 65px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #00e5a8;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+}
+
+/* ===== TARJETAS ===== */
+.comando {
+    width: 80%;
+    max-width: 700px;
+    background: rgba(59, 171, 33, 0.652);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+/* ===== EFECTO HOVER ===== */
+.comando:hover {
+    transform: scale(1.03);
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* ===== TEXTO ===== */
+.comando p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #ecf0f1;
+    margin: 0;
+}
+
+/* ===== CODIGO ===== */
+code {
+    background: rgba(0,0,0,0.25);
+    color: #00ffbf;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 15px;
+}
